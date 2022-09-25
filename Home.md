@@ -1,4 +1,4 @@
-# CREACIÓN DE RED DOMÉSTICA EN CISCO PACKET TRACER
+# Cableado Estructurado-LANs
 
 ## Archivo Packet Tracer
 
