@@ -1,4 +1,4 @@
-# Cableado Estructurado-LANs
+# CABLEADO ESTRUCTURADO -LANs
 
 ## Archivo Packet Tracer
 
@@ -55,7 +55,7 @@ Siguiendo con la nube de Internet, en la pestaña de vista física se instalaron
 Por último, se configuró el servidor de cisco.com. En la pestaña de servicios se seleccionó la opción "DHCP" y se activó este servicio, el nombre de grupo, gateway predeterminado, servidor DNS, dirección IP, máscara de subred y la cantidad máxima de usuarios. Despues se configuró como servidor DNS activando este servicio en la pestaña correspondiente, asignandole el nombre, la dirección y la asignación de gateway, DNS y IPv4 de manera estática, procedimiento que se repitio para la interfaz "FastEthernet con la dirección IP y la máscara de subred. [1]
 
 
-## Conclusiones
+## CONCLUSIONES
 
 Para finalizar se ejecutó el comando ping para verificar la conectividad del servidor Cisco.com
 
