@@ -21,6 +21,8 @@ El tipo de red utilizada en el desarrollo de este ejercicio es una red doméstic
 ## Topología 
 Se desarrolló una topología simple en árbol ya que el servidor se conecta a la nube, seguido por el módem que actúa como nodo central del cual se ramifican los nodos terminales (PC, portátil y smartphone). [3] 
 
+## PROCEDIMIENTO, RESULTADOS Y ANÁLISIS
+
 ## Especificaciones
 ### Arquitecturas
 Se hizo uso de la arquitectura Cliente-Servidor debido a que se relacionaba por medio de las peticiones a la nube para luego realizar la petición al servidor y de esta misma forma enviar la respuesta al cliente que en nuestro caso podria ser cualquier dispositivo que estamos usando. [6]
