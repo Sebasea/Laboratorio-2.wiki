@@ -1,4 +1,4 @@
-# CABLEADO ESTRUCTURADO -LANs
+# CABLEADO ESTRUCTURADO - VLANs
 
 ## Archivo Packet Tracer
 
@@ -7,7 +7,7 @@
 
 ### Procedimiento
  
-En primer lugar se montó la topología lógica ubicando los dispositivos de red (Switches, PCs y Router) y se realizaron las conexiones indicadas en la sala de interconexión. Para esto se dividieron los switches en 3 racks diferentes y a cada uno se le asigno un Patch Panel que permite organizar el cableado entre dispositivos realizando interconexiones faciles de modificar. A partir de esta topología, se configuraron los dispositivos por la terminal.
+En primer lugar se montó la topología lógica ubicando los dispositivos de red (Switches, PCs y Router) y se realizaron las conexiones indicadas en la sala de interconexión. Para esto se dividieron los switches en 3 racks diferentes y a cada uno se l e asigno un Patch Panel que permite organizar el cableado entre dispositivos realizando interconexiones faciles de modificar. A partir de esta topología, se configuraron los dispositivos por la terminal.
 
 **Switches**
 
@@ -15,6 +15,7 @@ Para los switches fueron asignados de igual manera el host name, la co
 
 
 **Router**
+
 Al router se le asigno un Host name, una contraseña y un banner. Seguido de esto se asignaron las direcciones IP del default gateway de las interfaces FastEthernet y la encapsulación de datos.
 
 
@@ -26,6 +27,10 @@ Por último en la pestaña de desktop, en la opción IP config se le asignaron a
 ### Resultados
 
 **Creación y configuración de las redes VLAN**  
+
+Conectividad entre PCs pertenecientes a la misma VLAN:
+
+Para realizar la verficación de la existencia de las VLAN se utilizó el comando "show vlan" y se comprobó que fueron configuradas correctamente.
 
 SWITCH 1
 
@@ -55,7 +60,46 @@ SWITCH 3
 
 ![WhatsApp Image 2022-09-25 at 9 04 33 PM](https://user-images.githubusercontent.com/78554835/192180157-b1f17ad4-fcbd-4d29-84a3-e1ad9a85721a.jpeg)
 
+**Realización de Telnet desde un PC a los demás switches y al router**
+
+Telnet desde un PC al swith 1
+
+![WhatsApp Image 2022-09-25 at 9 48 08 PM](https://user-images.githubusercontent.com/78554835/192185002-25ec141d-9993-4180-836d-587635c6b416.jpeg)
+
+ Telnet desde un PC al swith 2
+
+![WhatsApp Image 2022-09-25 at 9 49 20 PM](https://user-images.githubusercontent.com/78554835/192185061-a66ee71f-8061-40e0-af07-e4f87533c918.jpeg)
+
+
+ Telnet desde un Pc al swith 3
+
+![WhatsApp Image 2022-09-25 at 9 50 05 PM](https://user-images.githubusercontent.com/78554835/192185152-3d897ed1-6c6b-4b4d-9c10-8b856601ad31.jpeg)
+
+ Telnet desde un PC al router
+
+![WhatsApp Image 2022-09-25 at 9 51 09 PM](https://user-images.githubusercontent.com/78554835/192185357-26d30727-8d31-4ddd-9c26-fa8fc97d1034.jpeg)
+
+
 ### Análisis
+
+Conexión de los PCs con su puerta de enlace y conectividad con PCs pertenecientes a VLANs distintas:
+
+Para la verificación de la conectividad entre las PCs pertenencientes a la misma VLAN se utilizó el comando "ping "ip"" y se comprobó que existe una conexión se configuró una subinterfaz en el router para cada VLAN cuya dirección fue la asignada en los disntintos computadores. Una de las principakes razones por las que no puede haber conectividad entre PCs es pertenencientes a VLANS distintas es por una mala configuración de los default gateways o el router.
+
+![WhatsApp Image 2022-09-25 at 9 38 37 PM](https://user-images.githubusercontent.com/78554835/192184158-086b963d-ab20-4bec-b120-f7e45954a976.jpeg)
+
+
+Problemas de conectividad: 
+
+La conexión entre el switch y el router se había echo en una interfaz del router que no estaba configurada con una VLAN, en este caso la VLAN nativa por lo que se cambió la conexión a la puerta de enlace que tiene la interfaz a la VLAN nativa y así pudiera permitir la conectividad entre PCs que se encuentran en VLANs diferentes.
+
+Conexión no funciona
+
+![WhatsApp Image 2022-09-25 at 9 39 13 PM](https://user-images.githubusercontent.com/78554835/192184227-4a981c74-01bb-4563-a906-50b4e19ddcb0.jpeg)
+
+Correción y verificación de conectividad entre PCs pertenecientes a VLANs distintas. 
+
+![WhatsApp Image 2022-09-25 at 9 39 30 PM (1)](https://user-images.githubusercontent.com/78554835/192184442-637bafab-25a9-4d81-8820-df9ac6e4b27f.jpeg)
 
 
 
