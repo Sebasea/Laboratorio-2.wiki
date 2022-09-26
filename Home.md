@@ -7,7 +7,10 @@
 
 ### Procedimiento
  
-En primer lugar se montó la topología lógica ubicando los dispositivos de red (Switches, PCs y Router) y se realizaron las conexiones indicadas en la sala de interconexión. Para esto se dividieron los switches en 3 racks diferentes y a cada uno se l e asigno un Patch Panel que permite organizar el cableado entre dispositivos realizando interconexiones faciles de modificar. A partir de esta topología, se configuraron los dispositivos por la terminal.
+En primer lugar se montó la topología lógica ubicando los dispositivos de red (Switches, PCs y Router) y se realizaron las conexiones indicadas en la sala de interconexión. Para esto se dividieron los switches en 3 racks diferentes y a cada uno se le asigno un Patch Panel que permite organizar el cableado entre dispositivos realizando interconexiones faciles de modificar. A partir de esta topología, se configuraron los dispositivos por la terminal.
+
+![WhatsApp Image 2022-09-25 at 10 15 26 PM](https://user-images.githubusercontent.com/78554835/192187057-eee4e597-d50d-4473-aaec-49c1c65a669e.jpeg)
+
 
 **Switches**
 
