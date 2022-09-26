@@ -11,13 +11,16 @@ En primer lugar se montó la topología lógica ubicando los dispositivos de red
 
 **Switches**
 
+Para los switches fueron asignados de igual manera el host name, la co
 
 
 **Router**
+Al router se le asigno un Host name, una contraseña y un banner. Seguido de esto se asignaron las direcciones IP del default gateway de las interfaces FastEthernet y la encapsulación de datos.
 
 
 **PCs**
 
+Por último en la pestaña de desktop, en la opción IP config se le asignaron a cada PC la dirección IP, la máscara de subred y la default gateway.
 
 
 ### Resultados
