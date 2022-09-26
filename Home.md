@@ -51,7 +51,7 @@ SWITCH 3
 
 
 
-** Conectivdad de computador 1 a vlan 30 IP PC4** ping "ip"
+** Conectivdad de computador 1 a vlan 30 IP PC4**
 
 ![WhatsApp Image 2022-09-25 at 9 04 33 PM](https://user-images.githubusercontent.com/78554835/192179947-a295740d-81fd-4c15-bd6c-43785e224b17.jpeg)
 
@@ -62,6 +62,21 @@ SWITCH 3
 **Conectividad de computador 3 a vlan 10 IP PC6**
 
 ![WhatsApp Image 2022-09-25 at 9 04 33 PM](https://user-images.githubusercontent.com/78554835/192180157-b1f17ad4-fcbd-4d29-84a3-e1ad9a85721a.jpeg)
+
+**Verificación del protocolo STP**
+
+SWITCH 1
+
+![image](https://user-images.githubusercontent.com/78554835/192382063-4b28b324-e39e-4b30-8e66-f6f42103ad85.png)
+
+SWITCH 2
+
+![image](https://user-images.githubusercontent.com/78554835/192382135-b7e12e8d-3f8f-4fc5-83a8-9c2b66e894f8.png)
+
+SWITCH 3
+
+![image](https://user-images.githubusercontent.com/78554835/192382181-671097a5-c8e7-447f-a29a-b5211baa3bbc.png)
+
 
 **Realización de Telnet desde un PC a los demás switches y al router**
 
@@ -81,6 +96,7 @@ Telnet desde un PC al swith 1
  Telnet desde un PC al router
 
 ![WhatsApp Image 2022-09-25 at 9 51 09 PM](https://user-images.githubusercontent.com/78554835/192185357-26d30727-8d31-4ddd-9c26-fa8fc97d1034.jpeg)
+
 
 **Tráfico generado al verificar conectividad de un PC a otro sin protocolo STP**
 
@@ -103,24 +119,27 @@ Telnet desde un PC al swith 1
 
 ### Análisis
 
-Conexión de los PCs con su puerta de enlace y conectividad con PCs pertenecientes a VLANs distintas:
+**Conexión de los PCs con su puerta de enlace y conectividad con PCs pertenecientes a VLANs distintas:**
 
 Para la verificación de la conectividad entre las PCs pertenencientes a la misma VLAN se utilizó el comando "ping "ip"" y se comprobó que existe una conexión se configuró una subinterfaz en el router para cada VLAN cuya dirección fue la asignada en los disntintos computadores. Una de las principakes razones por las que no puede haber conectividad entre PCs es pertenencientes a VLANS distintas es por una mala configuración de los default gateways o el router.
 
 ![WhatsApp Image 2022-09-25 at 9 38 37 PM](https://user-images.githubusercontent.com/78554835/192184158-086b963d-ab20-4bec-b120-f7e45954a976.jpeg)
 
 
-Problemas de conectividad: 
+**Problemas de conectividad: **
 
 La conexión entre el switch y el router se había echo en una interfaz del router que no estaba configurada con una VLAN, en este caso la VLAN nativa por lo que se cambió la conexión a la puerta de enlace que tiene la interfaz a la VLAN nativa y así pudiera permitir la conectividad entre PCs que se encuentran en VLANs diferentes.
 
-Conexión no funciona
+**Conexión no funciona:**
 
 ![WhatsApp Image 2022-09-25 at 9 39 13 PM](https://user-images.githubusercontent.com/78554835/192184227-4a981c74-01bb-4563-a906-50b4e19ddcb0.jpeg)
 
 Correción y verificación de conectividad entre PCs pertenecientes a VLANs distintas. 
 
 ![WhatsApp Image 2022-09-25 at 9 39 30 PM (1)](https://user-images.githubusercontent.com/78554835/192184442-637bafab-25a9-4d81-8820-df9ac6e4b27f.jpeg)
+
+**Protocolo STP:**
+El protocolo de spanning tree se genera automaticamente, sin embargo, es necesario verificar que switch fue asignado como puente raíz. Para esto se utilizó el comando "show spanning-tree" el cual nos muestra la prioridad y la dirección MAC del switch seleccionado. Ya que en este caso no estamos analizando el protocolo respecto a las vlans y todos los switches mostraron la misma prioridad, fue necesario guiarnos por la dirección MAC concluyendo que el switch 3 tenía la menor siendo así el puente raíz.
 
 
 
@@ -138,4 +157,6 @@ Se hicieron 2 conexiones distintas entre el switch central y los demás lo que c
 
 # REFERENCIAS
 
-Sanchez, D. (2022, 29 julio). ¿Qué es un Panel de Parcheo en Cableado Estructurado y Para Qué Sirve? Recuperado 25 de septiembre de 2022, de https://info.ita.tech/blog/que-es-un-panel-de-parcheo-en-cableado-estructurado
+1] Sanchez, D. (2022, 29 julio). ¿Qué es un Panel de Parcheo en Cableado Estructurado y Para Qué Sirve? Recuperado 25 de septiembre de 2022, de https://info.ita.tech/blog/que-es-un-panel-de-parcheo-en-cableado-estructurado
+
+[2] Walton, A. (2018, 15 febrero). Funcionamiento del Protocolo de Árbol de Expansión (STP). CCNA desde Cero. Recuperado 26 de septiembre de 2022, de https://ccnadesdecero.es/protocolo-arbol-expansion-stp/#4_STA_Puente_raiz
