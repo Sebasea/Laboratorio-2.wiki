@@ -79,6 +79,24 @@ Telnet desde un PC al swith 1
 
 ![WhatsApp Image 2022-09-25 at 9 51 09 PM](https://user-images.githubusercontent.com/78554835/192185357-26d30727-8d31-4ddd-9c26-fa8fc97d1034.jpeg)
 
+**Tráfico generado al verificar conectividad de un PC a otro sin protocolo STP**
+
+![WhatsApp Image 2022-09-25 at 9 56 26 PM](https://user-images.githubusercontent.com/78554835/192185577-0d596edc-7178-40fc-bbaa-dcd50d7d0bab.jpeg)
+
+**Tráfico generado al verificar conectividad de un PC al gateway sin protocolo STP**
+
+![WhatsApp Image 2022-09-25 at 9 58 09 PM](https://user-images.githubusercontent.com/78554835/192185730-53048cd0-59a5-4d23-8508-1c14c03763ea.jpeg)
+
+**Tráfico generado al verificar conectividad entre dos PCs pertenecientes a VLANs distintas sin Protocolo STP**
+
+
+![WhatsApp Image 2022-09-25 at 10 01 28 PM](https://user-images.githubusercontent.com/78554835/192185827-e36e0976-3c31-4987-94c7-fb9675b021c5.jpeg)
+
+![WhatsApp Image 2022-09-25 at 10 01 48 PM](https://user-images.githubusercontent.com/78554835/192185834-5ac9c056-c76a-47ed-bdb0-e1d2596d0203.jpeg)
+
+![WhatsApp Image 2022-09-25 at 10 02 03 PM](https://user-images.githubusercontent.com/78554835/192185877-6c98442e-e0bf-4f87-a661-4fe54422c073.jpeg)
+
+
 
 ### Análisis
 
@@ -100,6 +118,8 @@ Conexión no funciona
 Correción y verificación de conectividad entre PCs pertenecientes a VLANs distintas. 
 
 ![WhatsApp Image 2022-09-25 at 9 39 30 PM (1)](https://user-images.githubusercontent.com/78554835/192184442-637bafab-25a9-4d81-8820-df9ac6e4b27f.jpeg)
+
+
 
 
 
