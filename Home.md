@@ -5,7 +5,7 @@
 
 ## Desarrollo (PROCEDIMIENTO, RESULTADOS Y ANÁLISIS) 
 
-### Prodecidmiento
+### Procedimiento
 
 
 ### Resultados
