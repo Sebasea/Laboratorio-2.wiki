@@ -148,7 +148,7 @@ Para verificar la posibilidad de realizar el telnet desde un PC a otros Switches
 Para verificar el trafico generado en la red entre un PC y el Gateway, se evidencio que realiza envíos por medio de los dispositivos hasta finalmente llegar a su destinatario  y de igual forma sucede para realizar el mismo proceso entre 2 PC's de diferente VLAN's.
 
 ## Conclusiones
-
+En conclusión, se realizó la practica de laboratorio empleando conceptos de Redes de área local para así poder hacer la creación de la red local, pudiendo configurar switches, pc's, VLAN's, etc. A pesar de algunos desafíos enfrentados durante la practica como el bucle entre switches, se encontró una solución efectiva y finalmente creamos la red de área local con su respectiva configuración y simulación.
 
 
 ## Desafíos
