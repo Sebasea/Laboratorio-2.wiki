@@ -144,6 +144,8 @@ El protocolo de spanning tree se genera automaticamente, sin embargo, es necesar
 **Telnet:**
 Para verificar la posibilidad de realizar el telnet desde un PC a otros Switches o El router, se debe usar el comando "telnet" junto a la dirección IP (Internet Protocol) ya sea del router o un switch, y se usa generalmente para acceder a otra maquina y manejarla de forma correcta.[3]
 
+**Trafico:**
+Para verificar el trafico generado en la red entre un PC y el Gateway, se evidencio que realiza envíos por medio de los dispositivos hasta finalmente llegar a su destinatario  y de igual forma sucede para realizar el mismo proceso entre 2 PC's de diferente VLAN's.
 
 ## Conclusiones
 
