@@ -98,15 +98,15 @@ Telnet desde un PC al swith 1
 ![WhatsApp Image 2022-09-25 at 9 51 09 PM](https://user-images.githubusercontent.com/78554835/192185357-26d30727-8d31-4ddd-9c26-fa8fc97d1034.jpeg)
 
 
-**Tráfico generado al verificar conectividad de un PC a otro sin protocolo STP**
+**Tráfico generado al verificar conectividad de un PC a otro protocolo STP**
 
 ![WhatsApp Image 2022-09-25 at 9 56 26 PM](https://user-images.githubusercontent.com/78554835/192185577-0d596edc-7178-40fc-bbaa-dcd50d7d0bab.jpeg)
 
-**Tráfico generado al verificar conectividad de un PC al gateway sin protocolo STP**
+**Tráfico generado al verificar conectividad de un PC al gateway protocolo STP**
 
 ![WhatsApp Image 2022-09-25 at 9 58 09 PM](https://user-images.githubusercontent.com/78554835/192185730-53048cd0-59a5-4d23-8508-1c14c03763ea.jpeg)
 
-**Tráfico generado al verificar conectividad entre dos PCs pertenecientes a VLANs distintas sin Protocolo STP**
+**Tráfico generado al verificar conectividad entre dos PCs pertenecientes a VLANs distintas Protocolo STP**
 
 
 ![WhatsApp Image 2022-09-25 at 10 01 28 PM](https://user-images.githubusercontent.com/78554835/192185827-e36e0976-3c31-4987-94c7-fb9675b021c5.jpeg)
@@ -126,7 +126,7 @@ Para la verificación de la conectividad entre las PCs pertenencientes a la mism
 ![WhatsApp Image 2022-09-25 at 9 38 37 PM](https://user-images.githubusercontent.com/78554835/192184158-086b963d-ab20-4bec-b120-f7e45954a976.jpeg)
 
 
-**Problemas de conectividad: **
+**Problemas de conectividad:**
 
 La conexión entre el switch y el router se había echo en una interfaz del router que no estaba configurada con una VLAN, en este caso la VLAN nativa por lo que se cambió la conexión a la puerta de enlace que tiene la interfaz a la VLAN nativa y así pudiera permitir la conectividad entre PCs que se encuentran en VLANs diferentes.
 
@@ -134,15 +134,15 @@ La conexión entre el switch y el router se había echo en una interfaz del rout
 
 ![WhatsApp Image 2022-09-25 at 9 39 13 PM](https://user-images.githubusercontent.com/78554835/192184227-4a981c74-01bb-4563-a906-50b4e19ddcb0.jpeg)
 
-Correción y verificación de conectividad entre PCs pertenecientes a VLANs distintas. 
+Corrección y verificación de conectividad entre PCs pertenecientes a VLANs distintas. 
 
 ![WhatsApp Image 2022-09-25 at 9 39 30 PM (1)](https://user-images.githubusercontent.com/78554835/192184442-637bafab-25a9-4d81-8820-df9ac6e4b27f.jpeg)
 
 **Protocolo STP:**
 El protocolo de spanning tree se genera automaticamente, sin embargo, es necesario verificar que switch fue asignado como puente raíz. Para esto se utilizó el comando "show spanning-tree" el cual nos muestra la prioridad y la dirección MAC del switch seleccionado. Ya que en este caso no estamos analizando el protocolo respecto a las vlans y todos los switches mostraron la misma prioridad, fue necesario guiarnos por la dirección MAC concluyendo que el switch 3 tenía la menor siendo así el puente raíz.
 
-
-
+**Telnet:**
+Para verificar la posibilidad de realizar el telnet desde un PC a otros Switches o El router, se debe usar el comando "telnet" junto a la dirección IP (Internet Protocol) ya sea del router o un switch, y se usa generalmente para acceder a otra maquina y manejarla de forma correcta.[3]
 
 
 ## Conclusiones
@@ -160,3 +160,7 @@ Se hicieron 2 conexiones distintas entre el switch central y los demás lo que c
 1] Sanchez, D. (2022, 29 julio). ¿Qué es un Panel de Parcheo en Cableado Estructurado y Para Qué Sirve? Recuperado 25 de septiembre de 2022, de https://info.ita.tech/blog/que-es-un-panel-de-parcheo-en-cableado-estructurado
 
 [2] Walton, A. (2018, 15 febrero). Funcionamiento del Protocolo de Árbol de Expansión (STP). CCNA desde Cero. Recuperado 26 de septiembre de 2022, de https://ccnadesdecero.es/protocolo-arbol-expansion-stp/#4_STA_Puente_raiz
+
+[3]Telnet: ¿qué es y cómo se activa? (n.d.). IONOS Digital Guide. Recuperado Septiembre 26, 2022, de https://www.ionos.es/digitalguide/servidores/herramientas/telnet-el-protocolo-para-cualquier-plataforma/
+
+‌
