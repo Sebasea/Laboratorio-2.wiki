@@ -2,6 +2,8 @@
 
 ## [Archivo Packet Tracer](https://unisabanaedu-my.sharepoint.com/:u:/r/personal/juanvirsu_unisabana_edu_co/Documents/Laboratorio%20Redes%202.pkt?csf=1&web=1&e=ECRlaj)
 
+## [Video explicativo Packet Tracer](https://unisabanaedu-my.sharepoint.com/:v:/g/personal/marianachca_unisabana_edu_co/EYbLnZ-chvtGu4NPLISE9pQBaATouKYJ9MGc0WFZYtXAaw?e=OBXDLM)
+
 
 ## Desarrollo (PROCEDIMIENTO, RESULTADOS Y ANÁLISIS) 
 
