@@ -1,6 +1,6 @@
 # CABLEADO ESTRUCTURADO - VLANs
 
-## Archivo Packet Tracer
+## [Archivo Packet Tracer](https://unisabanaedu-my.sharepoint.com/:u:/r/personal/juanvirsu_unisabana_edu_co/Documents/Laboratorio%20Redes%202.pkt?csf=1&web=1&e=ECRlaj)
 
 
 ## Desarrollo (PROCEDIMIENTO, RESULTADOS Y ANÁLISIS) 
